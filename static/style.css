@@ -1,0 +1,98 @@
+/* ===== ESTILO GENERAL ===== */
+body {
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 40px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+}
+
+/* ===== TITULOS ===== */
+h1, h2 {
+    font-weight: bold;
+    color: #0f172a;
+}
+
+/* ===== BOTONES ===== */
+.btn {
+    border-radius: 10px;
+    padding: 8px 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Botón verde */
+.btn-success {
+    background: #16a34a;
+    border: none;
+}
+
+.btn-success:hover {
+    background: #15803d;
+}
+
+/* Botón rojo */
+.btn-danger {
+    background: #dc2626;
+    border: none;
+}
+
+.btn-danger:hover {
+    background: #b91c1c;
+}
+
+/* Botón amarillo */
+.btn-warning {
+    background: #f59e0b;
+    border: none;
+    color: white;
+}
+
+.btn-warning:hover {
+    background: #d97706;
+}
+
+/* ===== TABLA ===== */
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: #0f172a;
+    color: white;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* ===== FORMULARIOS ===== */
+input {
+    border-radius: 10px !important;
+    padding: 10px;
+}
+
+input:focus {
+    border-color: #2563eb !important;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.5);
+}
+
+/* ===== TARJETA (CARD) ===== */
+.card {
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.15);
+}
+
+/* ===== CENTRADO FORM ===== */
+form {
+    max-width: 450px;
+    margin: auto;
+}

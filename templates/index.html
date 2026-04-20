@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="card p-4 shadow">
+
+    <h1 class="text-primary text-center">{{ evento.nombre }}</h1>
+
+    <p class="text-center">{{ evento.descripcion }}</p>
+
+    <p><b>📅 Fecha:</b> {{ evento.fecha }}</p>
+    <p><b>📍 Lugar:</b> {{ evento.lugar }}</p>
+
+    <div class="text-center">
+        <a href="/registro" class="btn btn-success">Registrarse</a>
+    </div>
+
+    <hr>
+
+    <h3>👥 Participantes inscritos</h3>
+
+    {% if participantes|length == 0 %}
+        <p class="text-danger">No hay inscritos aún</p>
+    {% endif %}
+
+    <ul class="list-group">
+
+        {% for p in participantes %}
+        <li class="list-group-item">
+            {{ p.nombre }} - {{ p.correo }} - {{ p.celular }}
+        </li>
+        {% endfor %}
+
+    </ul>
+
+</div>
+
+{% endblock %}
